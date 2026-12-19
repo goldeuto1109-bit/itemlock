@@ -1,0 +1,11 @@
+{
+ "key.itemlock.lock_key": "아이템 잠금 전환",
+ "tooltip.itemlock.locked": "[잠김]",
+ "message.itemlock.blocked": "잠긴 아이템입니다.",
+ "message.itemlock.locked": "%s 잠금",
+ "message.itemlock.unlocked": "%s 잠금 해제",
+ "message.itemlock.auto_added": "자동 잠금 등록: %s",
+ "message.itemlock.auto_removed": "자동 잠금 해제: %s",
+ "message.itemlock.auto_unlock_denied": "%s 은(는) 자동 잠금 중입니다. Shift+Q로 자동 잠금을 먼저 해제하세요.",
+ "category.itemlock": "아이템 잠금"
+}

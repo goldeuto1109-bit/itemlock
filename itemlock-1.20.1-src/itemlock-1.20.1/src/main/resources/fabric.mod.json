@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "itemlock",
+	"version": "${version}",
+	"name": "Item Lock",
+	"description": "Lock inventory items so they can't be dropped or put into containers. Client-side only.",
+	"authors": [],
+	"license": "CC0-1.0",
+	"icon": "assets/itemlock/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.itemlock.client.ItemLockClient"]
+	},
+	"mixins": ["itemlock.client.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.14.21",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

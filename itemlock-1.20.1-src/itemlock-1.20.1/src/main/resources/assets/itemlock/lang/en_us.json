@@ -1,0 +1,11 @@
+{
+	"key.itemlock.lock_key": "Toggle Item Lock",
+	"category.itemlock": "Item Lock",
+	"tooltip.itemlock.locked": "[Locked]",
+	"message.itemlock.blocked": "This item is locked.",
+	"message.itemlock.locked": "Locked %s",
+	"message.itemlock.unlocked": "Unlocked %s",
+	"message.itemlock.auto_added": "Auto-lock on: %s",
+	"message.itemlock.auto_removed": "Auto-lock off: %s",
+	"message.itemlock.auto_unlock_denied": "%s is auto-locked. Shift+Q to turn auto-lock off first."
+}
